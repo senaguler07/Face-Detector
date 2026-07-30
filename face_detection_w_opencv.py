@@ -1,7 +1,7 @@
 import cv2
 
-face_cascade = cv2.CascadeClassifier("haarcascade_frontalface_default.xml")
-face = cv2.imread("C:/Users/Sena/OneDrive/Desktop/proje3/assets/face.jpg")
+face_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+face = cv2.imread("C:/Users/Sena/OneDrive/Desktop/projeler/proje3/assets/face.jpg")
 face = cv2.resize(face, (0, 0), fx=0.25, fy=0.25)
 gray_face = cv2.cvtColor(face, cv2.COLOR_BGR2GRAY)
 
